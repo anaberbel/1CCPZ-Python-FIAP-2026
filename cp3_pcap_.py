@@ -8,10 +8,8 @@ criticos = 0
 maior_risco = 0
 auxiliar = 0
 
-
 for i in range (len(temperaturas)):
     for j in range (len(temperaturas[i])):
-
         media += temperaturas[i][j] / len(temperaturas[i])
 
         if temperaturas[i][j] >= 33:
@@ -29,26 +27,4 @@ for i in range (len(temperaturas)):
             media = 0
             criticos = 0
 
-
 print(f"Sala com maior risco: Sala {maior_risco}")
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-#soma as medias
-
-
-
-
-
-
